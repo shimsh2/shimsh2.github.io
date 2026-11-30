@@ -1,0 +1,15 @@
+{
+  "_help": "Remote popup. OFF while id is empty. To show: give a NEW id each time. See _shared/remote-notice/README.md",
+  "notice": {
+    "id": "",
+    "type": "message",
+    "below": "",
+    "force": false,
+    "frequency": "once",
+    "until": "",
+    "title": { "en": "", "he": "" },
+    "text": { "en": "", "he": "" },
+    "button": { "en": "", "he": "" },
+    "url": ""
+  }
+}
