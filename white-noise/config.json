@@ -1,0 +1,50 @@
+{
+ "adfreeEnabled": true,
+ "adfree": {
+  "en": {
+   "title": "24 hours without ads",
+   "sub": "Watch 1 short video. No banners until tomorrow.",
+   "cta": "Watch"
+  },
+  "iw": {
+   "title": "24 שעות בלי פרסומות",
+   "sub": "צפו בסרטון קצר אחד, ואין באנרים עד מחר.",
+   "cta": "לצפייה"
+  },
+  "ar": {
+   "title": "24 ساعة بدون إعلانات",
+   "sub": "شاهد فيديو قصيرًا واحدًا، ولا إعلانات حتى الغد.",
+   "cta": "شاهد"
+  },
+  "hi": {
+   "title": "24 घंटे बिना विज्ञापन",
+   "sub": "एक छोटा वीडियो देखें, कल तक कोई बैनर नहीं।",
+   "cta": "देखें"
+  },
+  "zh": {
+   "title": "24小时无广告",
+   "sub": "看一段短视频，明天之前没有横幅广告。",
+   "cta": "观看"
+  },
+  "de": {
+   "title": "24 Std. ohne Werbung",
+   "sub": "1 kurzes Video ansehen, bis morgen keine Banner.",
+   "cta": "Ansehen"
+  },
+  "ja": {
+   "title": "24時間広告なし",
+   "sub": "短い動画を1本見れば、明日までバナーなし。",
+   "cta": "見る"
+  },
+  "fr": {
+   "title": "24 h sans pub",
+   "sub": "1 courte vidéo, et plus de bannières jusqu’à demain.",
+   "cta": "Regarder"
+  },
+  "ko": {
+   "title": "24시간 광고 없음",
+   "sub": "짧은 동영상 1개로 내일까지 배너 없음.",
+   "cta": "보기"
+  }
+ }
+}
