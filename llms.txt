@@ -1,0 +1,7 @@
+# SHIM Apps
+> Free Android music and utility apps: precise instrument tuners (oud, kamancheh, guitar/bass/ukulele) and more. Tuning runs offline; sound is analysed on the phone and never recorded.
+
+## Apps
+- [Oud Tuner](https://shimsh2.github.io/oud-tuner/): Tune your oud in seconds with your phone. Arabic, Egyptian, Syrian, Iraqi and Turkish tunings, 7-course oud, automatic string detection. Works offline.  Google Play: https://play.google.com/store/apps/details?id=com.oudtuner.app
+- [Kamancheh Tuner](https://shimsh2.github.io/kamancheh-tuner/): Accurate kamancheh tuner: D G D G, fifths and fourths tunings, auto and chromatic modes. Made for bowed strings. Works offline.  Google Play: https://play.google.com/store/apps/details?id=com.kamanchehtuner.app
+- [Friendly Guitar Tuner](https://shimsh2.github.io/friendly-guitar-tuner/): Precision guitar, bass and ukulele tuner with Drop D, DADGAD and open tunings, plus chromatic mode. Accurate to about 1 cent. Works offline.  Google Play: https://play.google.com/store/apps/details?id=com.friendly.guitartuner
