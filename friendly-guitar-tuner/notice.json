@@ -1,15 +1,50 @@
 {
-  "_help": "Remote popup. OFF while id is empty. To show: give a NEW id each time. See _shared/remote-notice/README.md",
   "notice": {
-    "id": "",
-    "type": "message",
-    "below": "",
+    "id": "update-2026-12-13",
+    "type": "update",
+    "below": "1.2.4",
     "force": false,
     "frequency": "once",
     "until": "",
-    "title": { "en": "", "he": "" },
-    "text": { "en": "", "he": "" },
-    "button": { "en": "", "he": "" },
+    "title": {
+      "en": "Update available",
+      "es": "Actualización disponible",
+      "fr": "Mise à jour disponible",
+      "de": "Update verfügbar",
+      "nl": "Update beschikbaar",
+      "it": "Aggiornamento disponibile",
+      "pt": "Atualização disponível",
+      "sv": "Uppdatering finns",
+      "ja": "アップデートがあります",
+      "ko": "업데이트가 있습니다",
+      "ar": "تحديث متوفر"
+    },
+    "text": {
+      "en": "A new version is ready. Please update the app for the best tuning.",
+      "es": "Hay una nueva versión. Actualiza la aplicación para afinar mejor.",
+      "fr": "Une nouvelle version est prête. Mettez l’application à jour pour mieux accorder.",
+      "de": "Eine neue Version ist da. Bitte aktualisiere die App für bestes Stimmen.",
+      "nl": "Er is een nieuwe versie. Werk de app bij om nog beter te stemmen.",
+      "it": "È pronta una nuova versione. Aggiorna l’app per accordare al meglio.",
+      "pt": "Há uma nova versão. Atualize o app para afinar melhor.",
+      "sv": "En ny version är klar. Uppdatera appen för bästa stämning.",
+      "ja": "新しいバージョンがあります。より良いチューニングのためにアプリを更新してください。",
+      "ko": "새 버전이 준비되었습니다. 더 나은 튜닝을 위해 앱을 업데이트해 주세요.",
+      "ar": "إصدار جديد جاهز. يرجى تحديث التطبيق لأفضل دوزان."
+    },
+    "button": {
+      "en": "Update now",
+      "es": "Actualizar",
+      "fr": "Mettre à jour",
+      "de": "Jetzt aktualisieren",
+      "nl": "Nu bijwerken",
+      "it": "Aggiorna ora",
+      "pt": "Atualizar",
+      "sv": "Uppdatera nu",
+      "ja": "今すぐ更新",
+      "ko": "지금 업데이트",
+      "ar": "حدّث الآن"
+    },
     "url": ""
   }
 }

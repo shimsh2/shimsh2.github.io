@@ -1,15 +1,20 @@
 {
-  "_help": "Remote popup. OFF while id is empty. To show: give a NEW id each time. See _shared/remote-notice/README.md",
   "notice": {
-    "id": "",
+    "id": "update-2026-12-13",
     "type": "message",
-    "below": "",
+    "below": "1.1.2",
     "force": false,
     "frequency": "once",
     "until": "",
-    "title": { "en": "", "he": "" },
-    "text": { "en": "", "he": "" },
-    "button": { "en": "", "he": "" },
+    "title": {
+      "en": "Update available"
+    },
+    "text": {
+      "en": "A new version is ready. Please update the app in Google Play."
+    },
+    "button": {
+      "en": "OK"
+    },
     "url": ""
   }
 }
