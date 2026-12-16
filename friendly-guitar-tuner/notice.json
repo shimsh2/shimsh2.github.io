@@ -1,4 +1,5 @@
 {
+  "rating": { "enabled": true, "minOpens": 4, "delaySec": 6, "gap2Days": 30, "gap3Days": 90, "minOpensBetween": 10, "maxAsks": 3, "forceId": 0 },
   "notice": {
     "id": "update-2026-12-13",
     "type": "update",

@@ -1,4 +1,5 @@
 {
+  "rating": { "enabled": true, "minOpens": 4, "delaySec": 6, "gap2Days": 30, "gap3Days": 90, "minOpensBetween": 10, "maxAsks": 3, "forceId": 0 },
   "_help": "Remote popup. OFF while id is empty. To show: give a NEW id each time. See _shared/remote-notice/README.md",
   "notice": {
     "id": "",
