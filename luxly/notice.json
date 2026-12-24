@@ -1,0 +1,33 @@
+{
+  "rating": {
+    "enabled": true,
+    "minOpens": 4,
+    "delaySec": 6,
+    "gap2Days": 30,
+    "gap3Days": 90,
+    "minOpensBetween": 10,
+    "maxAsks": 3,
+    "forceId": 0
+  },
+  "notice": {
+    "id": "",
+    "type": "message",
+    "below": "",
+    "force": false,
+    "frequency": "once",
+    "until": "",
+    "title": {
+      "en": "",
+      "he": ""
+    },
+    "text": {
+      "en": "",
+      "he": ""
+    },
+    "button": {
+      "en": "",
+      "he": ""
+    },
+    "url": ""
+  }
+}
